@@ -34,8 +34,8 @@ const projects: ProjectItem[] = [
       "Ekspor laporan (PDF/Excel) otomatis",
     ],
     tech: ["Laravel", "PHP", "MySQL", "Tailwind CSS", "Blade"],
-    link: "https://github.com/muztahid01",
-    github: "https://github.com/muztahid01",
+    link: "https://github.com/muztahid01/Sistem-pelayanan-administrasi",
+    github: "https://github.com/muztahid01/Sistem-pelayanan-administrasi",
     image: "/images/Screenshot 2026-02-13 193142.png",
   },
   {
@@ -54,8 +54,8 @@ const projects: ProjectItem[] = [
       "Pencetakan hasil rekomendasi keputusan",
     ],
     tech: ["Laravel", "PHP", "Bootstrap", "JavaScript", "MySQL"],
-    link: "https://github.com/muztahid01",
-    github: "https://github.com/muztahid01",
+    link: "https://github.com/muztahid01/sistem_evaluasi_kinerja",
+    github: "https://github.com/muztahid01/sistem_evaluasi_kinerja",
     image: "/images/Screenshot 2026-08-11 132748.png",
   },
 ];
