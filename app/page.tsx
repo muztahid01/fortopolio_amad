@@ -4,6 +4,7 @@ import AboutSection from "./components/AboutSection";
 import SkillsSection from "./components/SkillsSection";
 import ExperienceSection from "./components/ExperienceSection";
 import ProjectsSection from "./components/ProjectsSection";
+import CertificatesSection from "./components/CertificatesSection";
 import ContactSection from "./components/ContactSection";
 import ScrollToTop from "./components/ScrollToTop";
 
@@ -17,6 +18,7 @@ export default function Home() {
         <SkillsSection />
         <ExperienceSection />
         <ProjectsSection />
+        <CertificatesSection />
         <ContactSection />
       </main>
       <ScrollToTop />

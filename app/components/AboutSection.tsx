@@ -68,23 +68,23 @@ export default function AboutSection() {
             </h3>
             <div style={{ display: "flex", flexDirection: "column", gap: "16px", color: "var(--text-secondary)", lineHeight: 1.8, fontSize: "1.05rem" }}>
               <p>
-                Halo! Saya <span style={{ color: "var(--neon-green)" }}>Akhmad Muztahid</span>, mahasiswa semester 6 Program Studi Teknik Informatika di Universitas Muhammadiyah Cirebon, berdomisili di Cirebon, Jawa Barat.
+                Halo! Saya <span style={{ color: "var(--neon-green)" }}>Akhmad Muztahid</span>, lulusan Sarjana (S1) Teknik Informatika dari Universitas Muhammadiyah Cirebon dengan IPK 3,51, berdomisili di Cirebon, Jawa Barat.
               </p>
               <p>
-                Saya memiliki latar belakang kuat di bidang pengembangan sistem informasi, arsitektur database, dan teknologi berbasis web seperti Laravel, PHP, dan ekosistem modern JavaScript. Saya berpengalaman membangun sistem informasi perpustakaan, sistem pendukung keputusan (SPK), hingga eksperimen antarmuka game interaktif berbasis Python.
+                Saya memiliki minat kuat dalam pengembangan web dan aplikasi, serta pengalaman membangun sistem informasi dan aplikasi web maupun mobile menggunakan React.js, React Native, Laravel, dan PHP, serta memegang sertifikasi BNSP Junior Web Development (2025).
               </p>
               <p>
-                Tertarik mendalami pengembangan perangkat lunak skala industri, kolaborasi tim profesional, dan siap memberikan kontribusi maksimal dalam dunia teknologi informasi.
+                Berpengalaman mengelola proyek dari tahap analisis kebutuhan hingga implementasi—termasuk penerapan metode MOORA pada sistem pendukung keputusan—dan siap memberikan kontribusi sebagai Web Developer.
               </p>
             </div>
             
             <div style={{ marginTop: "40px", display: "flex", gap: "16px", flexWrap: "wrap" }}>
               <a href="#contact" className="btn-primary">
-                <span>Let's Talk</span>
+                <span>Let&apos;s Talk</span>
               </a>
               <a
-                href="/resume.pdf"
-                download="Resume_Akhmad_Muztahid.pdf"
+                href="/cv.pdf"
+                download="CV_Akhmad_Muztahid.pdf"
                 className="btn-secondary"
                 style={{
                   display: "inline-flex",
@@ -121,20 +121,20 @@ export default function AboutSection() {
               }}
             >
               <div>
-                <h4 style={{ fontSize: "3rem", fontWeight: 800, color: "var(--neon-green)", lineHeight: 1 }}>03<span style={{ fontSize: "1.5rem" }}>+</span></h4>
-                <p style={{ color: "var(--text-muted)", fontFamily: "var(--font-geist-mono), monospace", fontSize: "0.85rem", marginTop: "8px" }}>Years Experience</p>
+                <h4 style={{ fontSize: "3rem", fontWeight: 800, color: "var(--neon-green)", lineHeight: 1 }}>3.51</h4>
+                <p style={{ color: "var(--text-muted)", fontFamily: "var(--font-geist-mono), monospace", fontSize: "0.85rem", marginTop: "8px" }}>GPA / IPK (4.00)</p>
               </div>
               <div>
-                <h4 style={{ fontSize: "3rem", fontWeight: 800, color: "var(--neon-cyan)", lineHeight: 1 }}>20<span style={{ fontSize: "1.5rem" }}>+</span></h4>
-                <p style={{ color: "var(--text-muted)", fontFamily: "var(--font-geist-mono), monospace", fontSize: "0.85rem", marginTop: "8px" }}>Projects Completed</p>
+                <h4 style={{ fontSize: "3rem", fontWeight: 800, color: "var(--neon-cyan)", lineHeight: 1 }}>2025</h4>
+                <p style={{ color: "var(--text-muted)", fontFamily: "var(--font-geist-mono), monospace", fontSize: "0.85rem", marginTop: "8px" }}>BNSP Junior Web Dev</p>
               </div>
               <div>
-                <h4 style={{ fontSize: "3rem", fontWeight: 800, color: "var(--neon-purple)", lineHeight: 1 }}>15<span style={{ fontSize: "1.5rem" }}>+</span></h4>
-                <p style={{ color: "var(--text-muted)", fontFamily: "var(--font-geist-mono), monospace", fontSize: "0.85rem", marginTop: "8px" }}>Happy Clients</p>
+                <h4 style={{ fontSize: "3rem", fontWeight: 800, color: "var(--neon-purple)", lineHeight: 1 }}>11<span style={{ fontSize: "1.5rem" }}>+</span></h4>
+                <p style={{ color: "var(--text-muted)", fontFamily: "var(--font-geist-mono), monospace", fontSize: "0.85rem", marginTop: "8px" }}>Tech &amp; Tools</p>
               </div>
               <div>
-                <h4 style={{ fontSize: "3rem", fontWeight: 800, color: "var(--text-primary)", lineHeight: 1 }}>10<span style={{ fontSize: "1.5rem" }}>k</span></h4>
-                <p style={{ color: "var(--text-muted)", fontFamily: "var(--font-geist-mono), monospace", fontSize: "0.85rem", marginTop: "8px" }}>Lines of Code</p>
+                <h4 style={{ fontSize: "3rem", fontWeight: 800, color: "var(--text-primary)", lineHeight: 1 }}>S1</h4>
+                <p style={{ color: "var(--text-muted)", fontFamily: "var(--font-geist-mono), monospace", fontSize: "0.85rem", marginTop: "8px" }}>Teknik Informatika</p>
               </div>
             </div>
           </div>

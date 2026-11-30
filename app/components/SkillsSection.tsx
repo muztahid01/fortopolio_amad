@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { FaReact, FaHtml5, FaGithub, FaPhp, FaLaravel, FaPython } from "react-icons/fa";
+import { FaReact, FaHtml5, FaGithub, FaPhp, FaLaravel, FaPython, FaBootstrap } from "react-icons/fa";
 import { SiNextdotjs, SiJavascript, SiGo, SiMysql } from "react-icons/si";
 
 const skills = [
@@ -10,12 +10,13 @@ const skills = [
   { name: "JavaScript", icon: SiJavascript, color: "#f7df1e" },
   { name: "React Native", icon: FaReact, color: "var(--neon-cyan)" },
   { name: "HTML/CSS", icon: FaHtml5, color: "#e34f26" },
+  { name: "Bootstrap", icon: FaBootstrap, color: "#7952B3" },
   { name: "Git/GitHub", icon: FaGithub, color: "#f05032" },
   { name: "PHP", icon: FaPhp, color: "#777BB4" },
   { name: "Laravel", icon: FaLaravel, color: "#FF2D20" },
   { name: "Golang", icon: SiGo, color: "#00ADD8" },
   { name: "Python", icon: FaPython, color: "#3776AB" },
-  { name: "mysql", icon:SiMysql, color: "#4479A1" },
+  { name: "MySQL", icon: SiMysql, color: "#4479A1" },
 ];
 
 export default function SkillsSection() {

@@ -73,7 +73,7 @@ export default function ContactSection() {
           </h2>
           <div style={{ width: "60px", height: "4px", background: "var(--neon-purple)", margin: "24px auto", borderRadius: "2px" }} />
           <p style={{ color: "var(--text-secondary)", fontSize: "1.1rem", marginTop: "24px" }}>
-            Although I'm not currently looking for any new opportunities, my inbox is always open. Whether you have a question or just want to say hi, I'll try my best to get back to you!
+            I&apos;m currently open to new opportunities as a Web Developer. Whether you have a project, job inquiry, or just want to say hi, feel free to reach out!
           </p>
         </div>
 

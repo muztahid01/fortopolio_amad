@@ -3,11 +3,10 @@
 import { useEffect, useRef, useState } from "react";
 
 const roles = [
+  "Web Developer",
   "Frontend Developer",
-  "React.js Expert",
-  "Next.js Developer",
-  "React Native Dev",
-  "UI/UX Enthusiast",
+  "React.js & React Native",
+  "Laravel Developer",
 ];
 
 function TypingEffect() {
@@ -165,13 +164,15 @@ export default function HeroSection() {
       id="home"
       className="grid-bg"
       style={{
-        minHeight: "100vh",
+        minHeight: "100svh",
         display: "flex",
+        flexDirection: "column",
         alignItems: "center",
-        justifyContent: "center",
+        justifyContent: "space-between",
         position: "relative",
         overflow: "hidden",
-        paddingTop: "72px",
+        paddingTop: "88px",
+        paddingBottom: "28px",
       }}
     >
       {/* Particle canvas */}
@@ -199,6 +200,7 @@ export default function HeroSection() {
           maxWidth: "1200px",
           width: "100%",
           padding: "0 24px",
+          margin: "auto 0",
           zIndex: 2,
           position: "relative",
         }}
@@ -311,7 +313,7 @@ export default function HeroSection() {
             {/* Description */}
             <p
               style={{
-                maxWidth: "520px",
+                maxWidth: "540px",
                 lineHeight: 1.8,
                 color: "var(--text-secondary)",
                 fontSize: "1rem",
@@ -321,9 +323,10 @@ export default function HeroSection() {
                 transition: "all 0.6s ease 0.4s",
               }}
             >
-              Passionate frontend developer crafting modern, fast, and beautiful
-              web & mobile applications. I turn ideas into reality with clean
-              code and pixel-perfect design.
+              Lulusan Teknik Informatika Universitas Muhammadiyah Cirebon (IPK 3,51)
+              &amp; pemegang sertifikasi BNSP Junior Web Development. Berpengalaman
+              membangun aplikasi web dan mobile menggunakan React.js, React Native,
+              Laravel, dan PHP.
             </p>
 
             {/* CTA Buttons */}
@@ -362,8 +365,8 @@ export default function HeroSection() {
                 <span>Contact Me</span>
               </a>
               <a
-                href="/resume.pdf"
-                download="Resume_Akhmad_Muztahid.pdf"
+                href="/cv.pdf"
+                download="CV_Akhmad_Muztahid.pdf"
                 className="btn-secondary"
                 style={{
                   display: "inline-flex",
@@ -444,6 +447,7 @@ export default function HeroSection() {
             }}
           >
             <div
+              className="hero-avatar-box"
               style={{
                 position: "relative",
                 width: "280px",
@@ -472,6 +476,7 @@ export default function HeroSection() {
 
               {/* Avatar circle */}
               <div
+                className="hero-avatar-circle"
                 style={{
                   width: "280px",
                   height: "280px",
@@ -482,7 +487,6 @@ export default function HeroSection() {
                   display: "flex",
                   alignItems: "center",
                   justifyContent: "center",
-                  fontSize: "7rem",
                   boxShadow:
                     "0 0 60px rgba(0,255,159,0.15), inset 0 0 60px rgba(0,255,159,0.05)",
                   animation: "pulse-glow 4s ease-in-out infinite",
@@ -490,17 +494,18 @@ export default function HeroSection() {
                   overflow: "hidden",
                 }}
               >
-                {/* Grid lines inside */}
-                <div
+                <img
+                  src="/images/poto%20profil.png"
+                  alt="Akhmad Muztahid"
                   style={{
-                    position: "absolute",
-                    inset: 0,
-                    backgroundImage:
-                      "linear-gradient(rgba(0,255,159,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(0,255,159,0.05) 1px, transparent 1px)",
-                    backgroundSize: "30px 30px",
+                    width: "100%",
+                    height: "100%",
+                    objectFit: "cover",
+                    objectPosition: "center 15%",
+                    position: "relative",
+                    zIndex: 1,
                   }}
                 />
-                <span style={{ position: "relative", zIndex: 1 }}>👨‍💻</span>
               </div>
 
               {/* Floating badges */}
@@ -516,8 +521,8 @@ export default function HeroSection() {
                   animation: "float 3s ease-in-out infinite",
                 }}
               >
-                <p style={{ fontSize: "0.65rem", color: "var(--text-muted)", fontFamily: "monospace", marginBottom: "2px" }}>Experience</p>
-                <p style={{ fontSize: "1rem", fontWeight: 700, color: "var(--neon-green)" }}>3+ Years</p>
+                <p style={{ fontSize: "0.65rem", color: "var(--text-muted)", fontFamily: "monospace", marginBottom: "2px" }}>IPK (S1)</p>
+                <p style={{ fontSize: "1rem", fontWeight: 700, color: "var(--neon-green)" }}>3.51 / 4.00</p>
               </div>
               <div
                 style={{
@@ -531,46 +536,62 @@ export default function HeroSection() {
                   animation: "float 4s ease-in-out infinite 1s",
                 }}
               >
-                <p style={{ fontSize: "0.65rem", color: "var(--text-muted)", fontFamily: "monospace", marginBottom: "2px" }}>Projects</p>
-                <p style={{ fontSize: "1rem", fontWeight: 700, color: "var(--neon-cyan)" }}>20+</p>
+                <p style={{ fontSize: "0.65rem", color: "var(--text-muted)", fontFamily: "monospace", marginBottom: "2px" }}>Sertifikasi</p>
+                <p style={{ fontSize: "0.9rem", fontWeight: 700, color: "var(--neon-cyan)" }}>BNSP Junior Web</p>
               </div>
             </div>
           </div>
         </div>
-
-        {/* Scroll indicator */}
-        <div
-          style={{
-            display: "flex",
-            flexDirection: "column",
-            alignItems: "center",
-            gap: "8px",
-            position: "absolute",
-            bottom: "40px",
-            left: "50%",
-            transform: "translateX(-50%)",
-            opacity: mounted ? 0.6 : 0,
-            transition: "opacity 1s ease 1s",
-            animation: "float 2s ease-in-out infinite",
-            cursor: "pointer",
-          }}
-          onClick={() => document.getElementById("about")?.scrollIntoView({ behavior: "smooth" })}
-        >
-          <span style={{ fontSize: "0.65rem", color: "var(--text-muted)", fontFamily: "monospace", letterSpacing: "0.1em" }}>SCROLL DOWN</span>
-          <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="var(--neon-green)" strokeWidth={1.5}>
-            <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
-          </svg>
-        </div>
       </div>
+
+      {/* Scroll indicator */}
+      <button
+        type="button"
+        aria-label="Scroll down to about section"
+        className="hero-scroll-down"
+        style={{
+          display: "flex",
+          flexDirection: "column",
+          alignItems: "center",
+          gap: "6px",
+          position: "relative",
+          zIndex: 2,
+          marginTop: "32px",
+          padding: "8px 16px",
+          background: "transparent",
+          border: "none",
+          opacity: mounted ? 0.75 : 0,
+          transition: "opacity 1s ease 1s",
+          animation: "float 2s ease-in-out infinite",
+          cursor: "pointer",
+        }}
+        onClick={() => document.getElementById("about")?.scrollIntoView({ behavior: "smooth" })}
+      >
+        <span
+          style={{
+            fontSize: "0.65rem",
+            color: "var(--text-secondary)",
+            fontFamily: "monospace",
+            letterSpacing: "0.15em",
+            whiteSpace: "nowrap",
+          }}
+        >
+          SCROLL DOWN
+        </span>
+        <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="var(--neon-green)" strokeWidth={1.5}>
+          <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
+        </svg>
+      </button>
 
       <style>{`
         @media (max-width: 900px) {
           #home {
-            padding-top: 100px !important;
-            padding-bottom: 60px !important;
+            padding-top: 96px !important;
+            padding-bottom: 24px !important;
           }
           .hero-grid {
             grid-template-columns: 1fr !important;
+            gap: 36px !important;
             text-align: center;
           }
           .hero-grid > div:first-child {
@@ -579,10 +600,26 @@ export default function HeroSection() {
             align-items: center;
           }
           .hero-avatar {
-            display: none !important;
+            display: flex !important;
+            justify-content: center;
+            order: -1;
+            margin-top: 8px;
+          }
+          .hero-avatar-box,
+          .hero-avatar-circle {
+            width: 190px !important;
+            height: 190px !important;
           }
           .hero-cta, .hero-socials {
             justify-content: center !important;
+          }
+          .hero-scroll-down {
+            margin-top: 28px !important;
+          }
+        }
+        @media (max-height: 680px) {
+          .hero-scroll-down {
+            margin-top: 20px !important;
           }
         }
       `}</style>
